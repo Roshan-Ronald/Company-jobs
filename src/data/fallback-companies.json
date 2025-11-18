@@ -1,0 +1,693 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "Tata Consultancy Services (TCS)",
+      "industry": "IT Services",
+      "location": "Bengaluru, India",
+      "website": "https://www.tcs.com",
+      "job_postings": [
+        {
+          "role": "Software Engineer (Backend)",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Design, develop and maintain backend services and APIs.",
+            "Write clean, testable code and participate in code reviews.",
+            "Work with cross-functional teams to integrate services."
+          ],
+          "qualifications": [
+            "Bachelor's in CS or related field.",
+            "Strong with Node.js / Java / Python and RESTful APIs.",
+            "Knowledge of relational & NoSQL databases, Git, CI/CD."
+          ],
+          "salary_range_in_INR": "6,00,000 - 12,00,000",
+          "apply_link": "https://www.tcs.com/careers"
+        },
+        {
+          "role": "HR Executive",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Support recruitment end-to-end for technical teams.",
+            "Coordinate onboarding, employee records and HRIS updates.",
+            "Assist with employee engagement and HR reporting."
+          ],
+          "qualifications": [
+            "Bachelor's degree in any discipline; HR diploma preferred.",
+            "Familiarity with ATS/HRIS systems and basic labour law.",
+            "Good communication and stakeholder coordination skills."
+          ],
+          "salary_range_in_INR": "3,00,000 - 6,00,000",
+          "apply_link": "https://www.tcs.com/careers"
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "name": "Infosys",
+      "industry": "IT Services & Consulting",
+      "location": "Bengaluru, India",
+      "website": "https://www.infosys.com",
+      "job_postings": [
+        {
+          "role": "Full Stack Developer",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Build UI components and backend services for enterprise apps.",
+            "Collaborate with UX and QA teams to ship features.",
+            "Optimize performance and write automated tests."
+          ],
+          "qualifications": [
+            "Bachelor's in Engineering or related.",
+            "Experience with React/Vue + Node/Java + SQL/NoSQL.",
+            "Practical knowledge of cloud platforms (AWS/Azure/GCP)."
+          ],
+          "salary_range_in_INR": "7,00,000 - 14,00,000",
+          "apply_link": "https://www.infosys.com/careers"
+        },
+        {
+          "role": "HR Executive - Talent Acquisition",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Source candidates, schedule interviews and coordinate offers.",
+            "Maintain applicant tracking records and hiring metrics.",
+            "Assist with campus hiring drives and employer branding."
+          ],
+          "qualifications": [
+            "Graduate degree; prior hiring experience preferred.",
+            "Comfortable using LinkedIn, job portals and sourcing tools.",
+            "Good interpersonal and documentation skills."
+          ],
+          "salary_range_in_INR": "3,50,000 - 7,00,000",
+          "apply_link": "https://www.infosys.com/careers"
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "name": "Wipro",
+      "industry": "IT Services",
+      "location": "Bengaluru, India",
+      "website": "https://www.wipro.com",
+      "job_postings": [
+        {
+          "role": "Cloud Engineer",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-5 years",
+          "responsibilities": [
+            "Design and operate cloud-native solutions (AWS/Azure/GCP).",
+            "Automate deployments and maintain infrastructure-as-code.",
+            "Troubleshoot incidents and optimize cloud costs."
+          ],
+          "qualifications": [
+            "Experience with Terraform/Ansible, Docker, Kubernetes.",
+            "Certification on at least one cloud provider preferred.",
+            "Strong scripting skills (Python/Shell)."
+          ],
+          "salary_range_in_INR": "8,00,000 - 16,00,000",
+          "apply_link": "https://www.wipro.com/careers"
+        },
+        {
+          "role": "HR Executive - Employee Relations",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Manage employee queries, grievances and policy adherence.",
+            "Support performance appraisal processes and promotions.",
+            "Coordinate training and compliance activities."
+          ],
+          "qualifications": [
+            "Graduate in any discipline; experience in corporate HR.",
+            "Knowledge of statutory compliance and labor law basics.",
+            "Good record keeping and communication skills."
+          ],
+          "salary_range_in_INR": "4,00,000 - 8,00,000",
+          "apply_link": "https://www.wipro.com/careers"
+        }
+      ]
+    },
+
+    {
+      "id": 4,
+      "name": "Accenture",
+      "industry": "Consulting & IT Services",
+      "location": "Mumbai / Bengaluru, India",
+      "website": "https://www.accenture.com/in-en",
+      "job_postings": [
+        {
+          "role": "DevOps Engineer",
+          "type": "Full-time",
+          "location": "Mumbai",
+          "experience": "2-5 years",
+          "responsibilities": [
+            "Implement CI/CD pipelines and automation for projects.",
+            "Monitor systems and collaborate with development teams.",
+            "Ensure secure and scalable deployment practices."
+          ],
+          "qualifications": [
+            "Experience with Jenkins/GitHub Actions, Docker, K8s.",
+            "Familiarity with monitoring (Prometheus/Grafana) and logging.",
+            "Good scripting and troubleshooting skills."
+          ],
+          "salary_range_in_INR": "9,00,000 - 18,00,000",
+          "apply_link": "https://www.accenture.com/in-en/careers"
+        },
+        {
+          "role": "HR Executive - Recruitment Operations",
+          "type": "Full-time",
+          "location": "Mumbai",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Manage candidate communications and interview logistics.",
+            "Track recruitment KPIs and maintain ATS data.",
+            "Coordinate with hiring managers and contractors."
+          ],
+          "qualifications": [
+            "Graduate with excellent organizational skills.",
+            "Experience using ATS and managing high-volume hiring.",
+            "Strong stakeholder management."
+          ],
+          "salary_range_in_INR": "4,00,000 - 9,00,000",
+          "apply_link": "https://www.accenture.com/in-en/careers"
+        }
+      ]
+    },
+
+    {
+      "id": 5,
+      "name": "IBM",
+      "industry": "Technology & Consulting",
+      "location": "Bengaluru, India",
+      "website": "https://www.ibm.com/in-en",
+      "job_postings": [
+        {
+          "role": "Data Engineer",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Design ETL/ELT pipelines and maintain data lakes/warehouses.",
+            "Work with data scientists to productionize models.",
+            "Ensure data quality, governance and performance tuning."
+          ],
+          "qualifications": [
+            "Experience with Spark, SQL, Python and cloud data services.",
+            "Understanding of data modeling and streaming systems.",
+            "Bachelor's in CS or related field."
+          ],
+          "salary_range_in_INR": "8,00,000 - 16,00,000",
+          "apply_link": "https://www.ibm.com/in-en/careers"
+        },
+        {
+          "role": "HR Executive - Learning & Development",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Coordinate L&D programs, training logistics and LMS updates.",
+            "Measure program effectiveness and collect feedback.",
+            "Work with managers on career development plans."
+          ],
+          "qualifications": [
+            "Graduate with prior L&D experience preferred.",
+            "Familiarity with LMS and measurement tools.",
+            "Strong planning and communication skills."
+          ],
+          "salary_range_in_INR": "4,50,000 - 9,00,000",
+          "apply_link": "https://www.ibm.com/in-en/careers"
+        }
+      ]
+    },
+
+    {
+      "id": 6,
+      "name": "Google",
+      "industry": "Internet & Cloud",
+      "location": "Bengaluru, India",
+      "website": "https://careers.google.com",
+      "job_postings": [
+        {
+          "role": "Site Reliability Engineer (SRE)",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "3-6 years",
+          "responsibilities": [
+            "Ensure availability, performance and reliability of services.",
+            "Automate operations and improve system observability.",
+            "Participate in on-call rotations and incident management."
+          ],
+          "qualifications": [
+            "Strong Linux, networking and systems programming skills.",
+            "Experience with large-scale distributed systems.",
+            "Proficiency in Python/Go or similar languages."
+          ],
+          "salary_range_in_INR": "18,00,000 - 40,00,000",
+          "apply_link": "https://careers.google.com"
+        },
+        {
+          "role": "HR Executive - People Operations",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Support day-to-day People Ops, onboarding/offboarding and records.",
+            "Assist with HR projects, policy updates and employee queries.",
+            "Work with cross-functional teams on HR initiatives."
+          ],
+          "qualifications": [
+            "Bachelor's degree; experience in fast-paced tech orgs preferred.",
+            "Comfortable with HR systems and process documentation.",
+            "Strong confidentiality and interpersonal skills."
+          ],
+          "salary_range_in_INR": "7,00,000 - 15,00,000",
+          "apply_link": "https://careers.google.com"
+        }
+      ]
+    },
+
+    {
+      "id": 7,
+      "name": "Microsoft",
+      "industry": "Software & Cloud",
+      "location": "Hyderabad / Bengaluru, India",
+      "website": "https://careers.microsoft.com",
+      "job_postings": [
+        {
+          "role": "Azure Cloud Engineer",
+          "type": "Full-time",
+          "location": "Hyderabad",
+          "experience": "2-5 years",
+          "responsibilities": [
+            "Design and implement Azure-based solutions and automation.",
+            "Work with customers to migrate and optimize workloads.",
+            "Maintain security and compliance of cloud deployments."
+          ],
+          "qualifications": [
+            "Experience with Azure services, ARM/Bicep, and IaC tools.",
+            "Scripting experience and problem-solving skills.",
+            "Relevant Azure certifications are a plus."
+          ],
+          "salary_range_in_INR": "12,00,000 - 28,00,000",
+          "apply_link": "https://careers.microsoft.com"
+        },
+        {
+          "role": "HR Executive - Talent Programs",
+          "type": "Full-time",
+          "location": "Hyderabad",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Manage campus hiring programs, intern onboarding and events.",
+            "Coordinate assessment logistics and candidate communication.",
+            "Report hiring metrics and support employer branding."
+          ],
+          "qualifications": [
+            "Graduate degree; experience in campus hiring preferred.",
+            "Great event coordination and stakeholder skills.",
+            "Comfortable with reporting & analytics."
+          ],
+          "salary_range_in_INR": "8,00,000 - 16,00,000",
+          "apply_link": "https://careers.microsoft.com"
+        }
+      ]
+    },
+
+    {
+      "id": 8,
+      "name": "Amazon (AWS & India Ops)",
+      "industry": "E-commerce & Cloud",
+      "location": "Hyderabad / Bengaluru, India",
+      "website": "https://www.amazon.in/ and https://aws.amazon.com/careers",
+      "job_postings": [
+        {
+          "role": "Backend Software Engineer - AWS",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-5 years",
+          "responsibilities": [
+            "Build scalable services and APIs for AWS products.",
+            "Participate in design, implementation and testing of features.",
+            "Drive operational excellence and reliability improvements."
+          ],
+          "qualifications": [
+            "Strong data structures & algorithms and system design skills.",
+            "Experience with Java/Python/Go and distributed systems.",
+            "AWS services familiarity is preferred."
+          ],
+          "salary_range_in_INR": "15,00,000 - 35,00,000",
+          "apply_link": "https://aws.amazon.com/careers"
+        },
+        {
+          "role": "HR Executive - Staffing & Operations",
+          "type": "Full-time",
+          "location": "Hyderabad",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Manage workforce scheduling, staffing admin and recordkeeping.",
+            "Coordinate with hiring teams on high-volume recruitment cycles.",
+            "Support compliance and employee welfare initiatives."
+          ],
+          "qualifications": [
+            "Graduate with exposure to high-volume hiring environments.",
+            "Detail-oriented with strong MS Excel skills.",
+            "Comfortable using ATS and HR systems."
+          ],
+          "salary_range_in_INR": "4,50,000 - 10,00,000",
+          "apply_link": "https://www.amazon.jobs"
+        }
+      ]
+    },
+
+    {
+      "id": 9,
+      "name": "Oracle",
+      "industry": "Database & Cloud",
+      "location": "Bengaluru, India",
+      "website": "https://www.oracle.com/in/corporate/careers/",
+      "job_postings": [
+        {
+          "role": "Cloud Solutions Developer",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Develop cloud-native apps and integrations on OCI.",
+            "Collaborate with customers on solution design and POCs.",
+            "Write unit/integration tests and maintain documentation."
+          ],
+          "qualifications": [
+            "Experience with Java/.NET or Python and cloud services.",
+            "Familiarity with containerization and CI/CD pipelines.",
+            "Bachelor's degree in CS or related discipline."
+          ],
+          "salary_range_in_INR": "10,00,000 - 20,00,000",
+          "apply_link": "https://www.oracle.com/in/corporate/careers/"
+        },
+        {
+          "role": "HR Executive - Compensation & Benefits",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Assist in administering compensation programs and benefits.",
+            "Maintain payroll inputs and liaise with payroll vendors.",
+            "Respond to employee queries about benefits and policies."
+          ],
+          "qualifications": [
+            "Graduate; prior payroll/benefits experience preferred.",
+            "Good with Excel and payroll systems.",
+            "Confidentiality and process orientation."
+          ],
+          "salary_range_in_INR": "5,00,000 - 11,00,000",
+          "apply_link": "https://www.oracle.com/in/corporate/careers/"
+        }
+      ]
+    },
+
+    {
+      "id": 10,
+      "name": "Cisco",
+      "industry": "Networking & Security",
+      "location": "Bengaluru / Chennai, India",
+      "website": "https://www.cisco.com/c/en_in/about/careers.html",
+      "job_postings": [
+        {
+          "role": "Network Software Engineer",
+          "type": "Full-time",
+          "location": "Bengaluru",
+          "experience": "2-5 years",
+          "responsibilities": [
+            "Develop network control plane software and automation tools.",
+            "Work on performance, testing and feature development.",
+            "Participate in system design and cross-team integration."
+          ],
+          "qualifications": [
+            "Degree in CS/ECE and strong networking fundamentals.",
+            "Experience with C/C++/Python and network protocols.",
+            "Comfortable with unit tests and CI systems."
+          ],
+          "salary_range_in_INR": "10,00,000 - 22,00,000",
+          "apply_link": "https://www.cisco.com/c/en_in/about/careers.html"
+        },
+        {
+          "role": "HR Executive - HR Operations",
+          "type": "Full-time",
+          "location": "Chennai",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Handle HR operations, compliance and employee record maintenance.",
+            "Coordinate benefits administration and HR reporting.",
+            "Support local HR initiatives and audits."
+          ],
+          "qualifications": [
+            "Graduate with experience in corporate HR operations.",
+            "Detail-oriented and comfortable with HR systems.",
+            "Good written and verbal communication."
+          ],
+          "salary_range_in_INR": "5,00,000 - 11,00,000",
+          "apply_link": "https://www.cisco.com/c/en_in/about/careers.html"
+        }
+      ]
+    },
+
+    {
+      "id": 11,
+      "name": "Deloitte",
+      "industry": "Professional Services",
+      "location": "Mumbai / India",
+      "website": "https://www2.deloitte.com/in/en/careers.html",
+      "job_postings": [
+        {
+          "role": "Software Engineer - Analytics",
+          "type": "Full-time",
+          "location": "Mumbai",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Implement analytics solutions and dashboards for clients.",
+            "Work with data pipelines and visualization tools.",
+            "Collaborate with consultants to deliver client projects."
+          ],
+          "qualifications": [
+            "Experience with Python, SQL and BI tools (PowerBI/Tableau).",
+            "Strong problem-solving and client-facing skills.",
+            "Relevant degree in analytics/computer science."
+          ],
+          "salary_range_in_INR": "6,00,000 - 13,00,000",
+          "apply_link": "https://www2.deloitte.com/in/en/careers.html"
+        },
+        {
+          "role": "HR Executive - Campus Recruitment",
+          "type": "Full-time",
+          "location": "Mumbai",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Plan and execute campus recruitment cycles.",
+            "Coordinate assessments, interviews, and onboarding.",
+            "Maintain relationships with colleges and placement teams."
+          ],
+          "qualifications": [
+            "Graduate; experience in campus hiring is a plus.",
+            "Excellent coordination and presentation skills.",
+            "Comfortable with hiring metrics and reporting."
+          ],
+          "salary_range_in_INR": "3,50,000 - 7,50,000",
+          "apply_link": "https://www2.deloitte.com/in/en/careers.html"
+        }
+      ]
+    },
+
+    {
+      "id": 12,
+      "name": "Capgemini",
+      "industry": "Consulting & IT Services",
+      "location": "Noida / India",
+      "website": "https://www.capgemini.com/in-en/careers/",
+      "job_postings": [
+        {
+          "role": "Frontend Developer",
+          "type": "Full-time",
+          "location": "Noida",
+          "experience": "1-4 years",
+          "responsibilities": [
+            "Develop responsive web interfaces using modern JS frameworks.",
+            "Collaborate with UX designers and backend engineers.",
+            "Ensure cross-browser compatibility and accessibility."
+          ],
+          "qualifications": [
+            "Experience with React/Vue, HTML5, CSS3 and JS tooling.",
+            "Good sense of UI/UX and performance best practices.",
+            "Bachelor's degree or equivalent."
+          ],
+          "salary_range_in_INR": "5,00,000 - 12,00,000",
+          "apply_link": "https://www.capgemini.com/in-en/careers/"
+        },
+        {
+          "role": "HR Executive - Onboarding",
+          "type": "Full-time",
+          "location": "Noida",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Manage new hire onboarding logistics and orientation schedules.",
+            "Ensure documentation and induction activities are completed.",
+            "Coordinate with IT and facilities for joiner needs."
+          ],
+          "qualifications": [
+            "Graduate and prior onboarding experience preferred.",
+            "Organized with good stakeholder communication.",
+            "Familiarity with HRIS is a plus."
+          ],
+          "salary_range_in_INR": "3,50,000 - 7,00,000",
+          "apply_link": "https://www.capgemini.com/in-en/careers/"
+        }
+      ]
+    },
+
+    {
+      "id": 13,
+      "name": "HCL Technologies",
+      "industry": "IT Services",
+      "location": "Noida / India",
+      "website": "https://www.hcltech.com/careers",
+      "job_postings": [
+        {
+          "role": "Backend Developer - Java",
+          "type": "Full-time",
+          "location": "Noida",
+          "experience": "1-4 years",
+          "responsibilities": [
+            "Develop backend microservices using Java/Spring Boot.",
+            "Write unit/integration tests and maintain CI pipelines.",
+            "Participate in design and sprint ceremonies."
+          ],
+          "qualifications": [
+            "Experience with Java, Spring Boot, RESTful services.",
+            "Good understanding of relational databases.",
+            "Bachelor's in CS or related discipline."
+          ],
+          "salary_range_in_INR": "6,00,000 - 12,00,000",
+          "apply_link": "https://www.hcltech.com/careers"
+        },
+        {
+          "role": "HR Executive - HRBP Support",
+          "type": "Full-time",
+          "location": "Noida",
+          "experience": "2-4 years",
+          "responsibilities": [
+            "Assist HRBPs in HR initiatives, performance cycles and reporting.",
+            "Maintain HR records and support employee queries.",
+            "Support local compliance and audits."
+          ],
+          "qualifications": [
+            "Graduate with corporate HR experience.",
+            "Good reporting and MS Office skills.",
+            "Highly organized and confidential."
+          ],
+          "salary_range_in_INR": "4,00,000 - 8,50,000",
+          "apply_link": "https://www.hcltech.com/careers"
+        }
+      ]
+    },
+
+    {
+      "id": 14,
+      "name": "Tech Mahindra",
+      "industry": "IT Services & Telecom",
+      "location": "Pune / India",
+      "website": "https://careers.techmahindra.com",
+      "job_postings": [
+        {
+          "role": "Full Stack Engineer",
+          "type": "Full-time",
+          "location": "Pune",
+          "experience": "1-4 years",
+          "responsibilities": [
+            "Work across frontend and backend to ship customer solutions.",
+            "Implement unit tests and collaborate on CI workflows.",
+            "Participate in agile ceremonies and deliver increments."
+          ],
+          "qualifications": [
+            "Hands-on with React/Angular + Node/Java backend.",
+            "Understanding of REST APIs and authentication models.",
+            "Bachelor's degree in relevant field."
+          ],
+          "salary_range_in_INR": "5,00,000 - 11,00,000",
+          "apply_link": "https://careers.techmahindra.com"
+        },
+        {
+          "role": "HR Executive - HR Operations",
+          "type": "Full-time",
+          "location": "Pune",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Manage employee lifecycle tasks and operations.",
+            "Support policy adherence and HR documentation.",
+            "Assist in payroll coordination and statutory compliance."
+          ],
+          "qualifications": [
+            "Graduate with exposure to HR operations.",
+            "Good with process orientation and excel.",
+            "Ability to handle confidential records."
+          ],
+          "salary_range_in_INR": "3,50,000 - 7,50,000",
+          "apply_link": "https://careers.techmahindra.com"
+        }
+      ]
+    },
+
+    {
+      "id": 15,
+      "name": "Cognizant",
+      "industry": "IT Services & Consulting",
+      "location": "Chennai / India",
+      "website": "https://careers.cognizant.com",
+      "job_postings": [
+        {
+          "role": "QA Automation Engineer",
+          "type": "Full-time",
+          "location": "Chennai",
+          "experience": "1-4 years",
+          "responsibilities": [
+            "Build and maintain automated test suites (Selenium/Playwright).",
+            "Create test plans and execute test cases for releases.",
+            "Work with dev teams to resolve defects and improve quality."
+          ],
+          "qualifications": [
+            "Experience with test automation frameworks and CI integration.",
+            "Knowledge of JavaScript/Java and testing best practices.",
+            "Bachelor's degree in a technical field."
+          ],
+          "salary_range_in_INR": "5,00,000 - 11,00,000",
+          "apply_link": "https://careers.cognizant.com"
+        },
+        {
+          "role": "HR Executive - Employee Engagement",
+          "type": "Full-time",
+          "location": "Chennai",
+          "experience": "1-3 years",
+          "responsibilities": [
+            "Plan and execute employee engagement programs and surveys.",
+            "Support internal communications and recognition programs.",
+            "Track engagement metrics and support team culture initiatives."
+          ],
+          "qualifications": [
+            "Graduate with experience in engagement & internal communications.",
+            "Strong event coordination skills and creativity.",
+            "Good written & presentation skills."
+          ],
+          "salary_range_in_INR": "3,50,000 - 7,00,000",
+          "apply_link": "https://careers.cognizant.com"
+        }
+      ]
+    }
+  ]
+}
